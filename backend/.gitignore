@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+coverage/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime state and generated uploads
+*.log
+*.local
+/.db-setup-done
+uploads/tickets/*.png
+!uploads/tickets/.gitkeep
+uploads/events/*
+!uploads/events/.gitkeep
+uploads/avatars/*
+!uploads/avatars/.gitkeep

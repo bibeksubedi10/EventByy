@@ -1,0 +1,2 @@
+ALTER TABLE `bookings` ADD COLUMN `paymentReference` VARCHAR(191) NULL, ADD COLUMN `transactionUuid` VARCHAR(191) NULL;
+CREATE UNIQUE INDEX `bookings_transactionUuid_key` ON `bookings`(`transactionUuid`);

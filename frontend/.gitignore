@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs and local tooling files
+*.log
+*.local
+.eslintcache

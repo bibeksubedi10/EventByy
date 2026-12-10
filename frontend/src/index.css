@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Clash Display", "Space Grotesk", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-primary-50: #f2effd;
+  --color-primary-100: #e5dffc;
+  --color-primary-200: #c8b9f8;
+  --color-primary-300: #a68ff3;
+  --color-primary-400: #8b6ef2;
+  --color-primary-500: #6C4CF1;
+  --color-primary-600: #5c3ce0;
+  --color-primary-700: #4b2fbb;
+  --color-primary-800: #3c2695;
+  --color-primary-900: #2f1e78;
+
+  --color-accent-50: #fff1f1;
+  --color-accent-100: #ffe1e1;
+  --color-accent-300: #ffa6a6;
+  --color-accent-400: #ff8a8a;
+  --color-accent-500: #FF6B6B;
+  --color-accent-600: #ec4c4c;
+  --color-accent-700: #c93838;
+
+  --color-bg: #F8FAFC;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark body {
+  background-color: #0B0A14;
+  color: #EDEBFA;
+}
+
+::selection {
+  background: var(--color-primary-300);
+  color: #201a3d;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+html.dark .glass {
+  background: rgba(24, 20, 44, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+html.dark .glass-strong {
+  background: rgba(20, 17, 38, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gradient-primary {
+  background-image: linear-gradient(135deg, #6C4CF1 0%, #8B6EF2 45%, #FF6B6B 120%);
+}
+
+.text-gradient {
+  background-image: linear-gradient(135deg, #6C4CF1 0%, #FF6B6B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(108,76,241,0.35); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(108,76,241,0.55); }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
